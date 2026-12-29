@@ -8,6 +8,9 @@ Two original, dependency-free browser prototypes inspired by the mechanics of Gr
 - Move / Stop judges input only after a 0.45-second reaction window following each light change or resume.
 - Mouse, touch, and keyboard controls. Room to Grow: arrows position the crosshair (up/down step), Space grows. The starting point stays fixed while growing.
 
+
+![Switchboard Architecture](docs/architecture.svg)
+
 ## Run
 
 Open `dist/index.html` in a modern browser, or serve `dist/` with a static HTTP server. Use a consistent origin for repeat visits; localhost and the hosted site have separate storage.
