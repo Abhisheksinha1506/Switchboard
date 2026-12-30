@@ -8,29 +8,7 @@ Two original, dependency-free browser prototypes inspired by the mechanics of Gr
 - Move / Stop judges input only after a 0.45-second reaction window following each light change or resume.
 - Mouse, touch, and keyboard controls. Room to Grow: arrows position the crosshair (up/down step), Space grows. The starting point stays fixed while growing.
 
-![arcade-lab Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (JavaScript/Python)"]
-        UI["app.js, analyze.py"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["save, show, clearInput, openGame"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["React, Three.js"]
-        Audit["[AUDIT] No automated test suite detected"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Screenshot of Arcade Lab](docs/screenshot.jpg)
 
 ## Run
 
