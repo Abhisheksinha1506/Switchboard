@@ -8,7 +8,7 @@ Two original, dependency-free browser prototypes inspired by the mechanics of Gr
 - Move / Stop judges input only after a 0.45-second reaction window following each light change or resume.
 - Mouse, touch, and keyboard controls. Room to Grow: arrows position the crosshair (up/down step), Space grows. The starting point stays fixed while growing.
 
-![Switchboard Architecture](docs/architecture.svg)
+![arcade-lab Architecture](docs/architecture.svg)
 
 <details>
 <summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
